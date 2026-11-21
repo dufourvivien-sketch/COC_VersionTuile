@@ -1,0 +1,10 @@
+.godot/
+.import/
+export_presets.cfg
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
