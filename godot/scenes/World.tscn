@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://5tqy22d1mi14"]
+
+[ext_resource type="Script" uid="uid://ea8r0witvvdh" path="res://scripts/Camera.gd" id="1_d1c63"]
+[ext_resource type="Script" uid="uid://qj54imwtd761" path="res://scripts/TerritoryLayer.gd" id="2_7g83o"]
+[ext_resource type="Script" uid="uid://b4npd3d2kyxfw" path="res://scripts/RoadLayer.gd" id="2_d1c63"]
+[ext_resource type="Script" uid="uid://ds7uo4nx5t2im" path="res://scripts/Background.gd" id="3_7g83o"]
+
+[node name="Node2D" type="Node2D" unique_id=858895243]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=267392201]
+offset = Vector2(2048, 2048)
+zoom = Vector2(0.2, 0.2)
+script = ExtResource("1_d1c63")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1783606107]
+centered = false
+script = ExtResource("3_7g83o")
+
+[node name="TerritoryLayer" type="TileMapLayer" parent="." unique_id=412016524]
+enabled = false
+script = ExtResource("2_7g83o")
+
+[node name="RoadLayer" type="Node2D" parent="." unique_id=690169301]
+script = ExtResource("2_d1c63")
