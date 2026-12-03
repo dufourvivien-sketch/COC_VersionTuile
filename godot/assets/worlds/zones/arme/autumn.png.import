@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnrl1qpfohn7o"
-path="res://.godot/imported/road_horizontal_old.png-74b7a47c41d7866d0a969e6e422978af.ctex"
+uid="uid://lat872j4w5xp"
+path="res://.godot/imported/autumn.png-f485f321023a2c8b05def1369b414140.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/road/road_horizontal_old.png"
-dest_files=["res://.godot/imported/road_horizontal_old.png-74b7a47c41d7866d0a969e6e422978af.ctex"]
+source_file="res://assets/worlds/zones/arme/autumn.png"
+dest_files=["res://.godot/imported/autumn.png-f485f321023a2c8b05def1369b414140.ctex"]
 
 [params]
 

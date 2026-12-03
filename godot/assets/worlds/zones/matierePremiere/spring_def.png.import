@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ei5w0m8qx5l"
-path="res://.godot/imported/road_t_s.png-043f398bcc4f647a2dbf7856cd994d9e.ctex"
+uid="uid://h5wxksfxjyph"
+path="res://.godot/imported/spring_def.png-887bdfa3e1faf395b429f927d63c8ab2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/road/road_t_s.png"
-dest_files=["res://.godot/imported/road_t_s.png-043f398bcc4f647a2dbf7856cd994d9e.ctex"]
+source_file="res://assets/worlds/zones/matierePremiere/spring_def.png"
+dest_files=["res://.godot/imported/spring_def.png-887bdfa3e1faf395b429f927d63c8ab2.ctex"]
 
 [params]
 

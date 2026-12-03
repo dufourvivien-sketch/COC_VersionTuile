@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdfbifa04y861"
-path="res://.godot/imported/road_cross.png-0e3ae730474590564786dbf795227a8b.ctex"
+uid="uid://g4d0v6lk0etm"
+path="res://.godot/imported/road_t_n.png-216f00161748f08c06c2694fb3ad5df1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/road/road_cross.png"
-dest_files=["res://.godot/imported/road_cross.png-0e3ae730474590564786dbf795227a8b.ctex"]
+source_file="res://assets/worlds/road/main/road_t_n.png"
+dest_files=["res://.godot/imported/road_t_n.png-216f00161748f08c06c2694fb3ad5df1.ctex"]
 
 [params]
 

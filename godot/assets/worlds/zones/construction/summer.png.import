@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bocyu2aqae07q"
-path="res://.godot/imported/road_t_n.png-c642de68d74e765aa28f74383c35be11.ctex"
+uid="uid://c07mn3k66m1mp"
+path="res://.godot/imported/summer.png-3f41a9cf898ba67cc3c744e52e4b7032.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/road/road_t_n.png"
-dest_files=["res://.godot/imported/road_t_n.png-c642de68d74e765aa28f74383c35be11.ctex"]
+source_file="res://assets/worlds/zones/construction/summer.png"
+dest_files=["res://.godot/imported/summer.png-3f41a9cf898ba67cc3c744e52e4b7032.ctex"]
 
 [params]
 
