@@ -3,94 +3,120 @@
 [ext_resource type="Script" uid="uid://cwpq7bknmbt5b" path="res://scripts/main_menu.gd" id="1_yqorp"]
 [ext_resource type="Texture2D" uid="uid://c26f7k8tvh4fn" path="res://assets/menu/fond1.jpg" id="2_0ykhv"]
 
-[node name="MainMenu" type="Control" unique_id=1428027367]
+[node name="MainMenu" type="Control" unique_id=169700917]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 1920.0
-offset_bottom = 1080.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_yqorp")
 
-[node name="Background" type="TextureRect" parent="." unique_id=44024405]
+[node name="Background" type="TextureRect" parent="." unique_id=1214469524]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-offset_transform_enabled = true
 texture = ExtResource("2_0ykhv")
 expand_mode = 1
+stretch_mode = 6
 
-[node name="Overlay" type="ColorRect" parent="." unique_id=1983737144]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Overlay" type="ColorRect" parent="." unique_id=336198325]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 color = Color(0, 0, 0, 0.45490196)
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1919335665]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1767126148]
 layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.192
-anchor_bottom = 0.25100002
-offset_left = 276.0
-offset_top = 32.0
-offset_right = 1340.36
-offset_bottom = 770.92
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -260.0
+offset_right = 260.0
+offset_bottom = 260.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
-[node name="LogoLabel" type="Label" parent="." unique_id=1493981725]
-custom_minimum_size = Vector2(25, 80)
-layout_mode = 0
-offset_left = 613.0
-offset_top = 352.0
-offset_right = 1319.0
-offset_bottom = 440.0
+[node name="LogoLabel" type="Label" parent="." unique_id=1646871078]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -353.0
+offset_top = 270.0
+offset_right = 353.0
+offset_bottom = 350.0
+grow_horizontal = 2
 theme_override_font_sizes/font_size = 52
 text = "CROWN OF CONQUEST"
 horizontal_alignment = 1
 
-[node name="MenuContainer" type="VBoxContainer" parent="." unique_id=1178038957]
-layout_mode = 0
-offset_left = 571.0
-offset_top = 370.0
-offset_right = 1277.0
-offset_bottom = 913.0
-offset_transform_enabled = true
-offset_transform_position = Vector2(25, 180)
+[node name="MenuContainer" type="VBoxContainer" parent="." unique_id=294164834]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -125.0
+offset_right = 200.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_constants/separation = 15
 
-[node name="BtnNewGame" type="Button" parent="MenuContainer" unique_id=1189517320]
-custom_minimum_size = Vector2(350, 50)
+[node name="BtnNewGame" type="Button" parent="MenuContainer" unique_id=1999245226]
+custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "MENU_NEW_GAME"
 
-[node name="BtnLoadGame" type="Button" parent="MenuContainer" unique_id=1675810388]
-custom_minimum_size = Vector2(150, 50)
+[node name="BtnLoadGame" type="Button" parent="MenuContainer" unique_id=1691247073]
+custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "MENU_LOAD_GAME"
 
-[node name="BtnOptions" type="Button" parent="MenuContainer" unique_id=1261587838]
-custom_minimum_size = Vector2(350, 50)
+[node name="BtnOptions" type="Button" parent="MenuContainer" unique_id=461988810]
+custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "MENU_OPTIONS"
 
-[node name="BtnQuit" type="Button" parent="MenuContainer" unique_id=302941690]
-custom_minimum_size = Vector2(350, 50)
+[node name="BtnQuit" type="Button" parent="MenuContainer" unique_id=1145655419]
+custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 30
 text = "MENU_QUIT"
 
-[node name="VersionLabel" type="Label" parent="." unique_id=1043464054]
+[node name="VersionLabel" type="Label" parent="." unique_id=879331012]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.94400007
-anchor_top = 0.9620001
-anchor_right = 0.94400007
-anchor_bottom = 0.9620001
-offset_left = -1812.4801
-offset_top = -1038.9601
-offset_right = -1692.4801
-offset_bottom = -1015.9601
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -40.0
+offset_right = -20.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
 text = "v0.1 Alpha"
+
+[connection signal="pressed" from="MenuContainer/BtnNewGame" to="." method="_on_btn_new_game_pressed"]
+[connection signal="pressed" from="MenuContainer/BtnLoadGame" to="." method="_on_btn_load_game_pressed"]
+[connection signal="pressed" from="MenuContainer/BtnOptions" to="." method="_on_btn_options_pressed"]
+[connection signal="pressed" from="MenuContainer/BtnQuit" to="." method="_on_btn_quit_pressed"]

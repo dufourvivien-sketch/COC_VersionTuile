@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biuy7ftjie08m"
-path="res://.godot/imported/winter.png-31898d4fa9d38049f847c42133200581.ctex"
+uid="uid://bxbm37bukuqw4"
+path="res://.godot/imported/winter.png-28fc50e7507944abef6236d4a65fc500.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/zones/Indus/winter.png"
-dest_files=["res://.godot/imported/winter.png-31898d4fa9d38049f847c42133200581.ctex"]
+source_file="res://assets/worlds/zones/indus/winter.png"
+dest_files=["res://.godot/imported/winter.png-28fc50e7507944abef6236d4a65fc500.ctex"]
 
 [params]
 

@@ -3,3 +3,10 @@ MENU_NEW_GAME,Nouvelle partie,New Game,Neues Spiel,Nuevo juego
 MENU_LOAD_GAME,Charger partie,Load Game,Spiel Laden,Cargar partida
 MENU_OPTIONS,Options,Options,Optionen,Opciones
 MENU_QUIT,Quitter,Quit,Beenden,Salir
+SCREEN_NEW_GAME,Nouvelle partie,New Game,Neues Spiel,Nuevo juego
+NEW_WORLD_NAME,Nom du monde,World name,Weltname,Nombre del mundo
+NEW_WORLD_NAME_PLACEHOLDER,Mon royaume,My kingdom,Mein Reich,Mi reino
+START_GAME,Commencer,Start,Starten,Comenzar
+SCREEN_OPTIONS,Options,Options,Optionen,Opciones
+LANGUAGE_LANGUE,Langue,Language,Sprache,Idioma
+BACK,Retour,Back,Zurück,Volver

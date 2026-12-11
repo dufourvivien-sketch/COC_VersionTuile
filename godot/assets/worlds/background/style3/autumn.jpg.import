@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://03owebx3tylg"
-path="res://.godot/imported/Automn.jpg-2baaf3c2bb43ecafcb4b8eaeecbcb3da.ctex"
+path="res://.godot/imported/autumn.jpg-1c616facd21c3f9fe97aecd1d2be1b93.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/background/style3/Automn.jpg"
-dest_files=["res://.godot/imported/Automn.jpg-2baaf3c2bb43ecafcb4b8eaeecbcb3da.ctex"]
+source_file="res://assets/worlds/background/style3/autumn.jpg"
+dest_files=["res://.godot/imported/autumn.jpg-1c616facd21c3f9fe97aecd1d2be1b93.ctex"]
 
 [params]
 

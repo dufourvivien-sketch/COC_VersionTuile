@@ -7,13 +7,7 @@ extends Control
 
 
 func _ready() -> void:
-	print("----VDU----")
-	TranslationServer.set_locale("fr")
 	update_texts()
-	
-
-func _on_btn_new_game_mouse_entered():
-	print("SURVOL")
 	
 func _on_btn_new_game_pressed() -> void:
 	get_tree().change_scene_to_file(

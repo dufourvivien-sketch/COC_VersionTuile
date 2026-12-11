@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7vomqw3ox5ge"
-path="res://.godot/imported/spring_def.png-1005e1783cf96c45c4b72bf61137358a.ctex"
+uid="uid://b71nccqncphda"
+path="res://.godot/imported/spring_def.png-9403e935466c1651c57cf6bcb137e138.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/zones/Indus/spring_def.png"
-dest_files=["res://.godot/imported/spring_def.png-1005e1783cf96c45c4b72bf61137358a.ctex"]
+source_file="res://assets/worlds/zones/indus/spring_def.png"
+dest_files=["res://.godot/imported/spring_def.png-9403e935466c1651c57cf6bcb137e138.ctex"]
 
 [params]
 

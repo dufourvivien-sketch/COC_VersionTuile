@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xow0dthur7gq"
-path="res://.godot/imported/summer.png-c47492d3774e32711904ba9dd7198ed4.ctex"
+uid="uid://cwj6nh3al47jg"
+path="res://.godot/imported/summer.png-74e36889185a1942a80a01c4e85724bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/zones/Indus/summer.png"
-dest_files=["res://.godot/imported/summer.png-c47492d3774e32711904ba9dd7198ed4.ctex"]
+source_file="res://assets/worlds/zones/indus/summer.png"
+dest_files=["res://.godot/imported/summer.png-74e36889185a1942a80a01c4e85724bb.ctex"]
 
 [params]
 

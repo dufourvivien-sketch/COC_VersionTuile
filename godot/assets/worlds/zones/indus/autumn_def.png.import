@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yfm6ksyrwuuf"
-path="res://.godot/imported/autumn_def.png-7c3b206985f6419fc41dd4601adae30a.ctex"
+uid="uid://cabd6ua60twgm"
+path="res://.godot/imported/autumn_def.png-5820ee19f8fd204b982eea00af109fd0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/worlds/zones/Indus/autumn_def.png"
-dest_files=["res://.godot/imported/autumn_def.png-7c3b206985f6419fc41dd4601adae30a.ctex"]
+source_file="res://assets/worlds/zones/indus/autumn_def.png"
+dest_files=["res://.godot/imported/autumn_def.png-5820ee19f8fd204b982eea00af109fd0.ctex"]
 
 [params]
 
