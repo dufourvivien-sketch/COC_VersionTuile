@@ -10,3 +10,32 @@ START_GAME,Commencer,Start,Starten,Comenzar
 SCREEN_OPTIONS,Options,Options,Optionen,Opciones
 LANGUAGE_LANGUE,Langue,Language,Sprache,Idioma
 BACK,Retour,Back,Zurück,Volver
+HUD_SEASON,Saison,Season,Jahreszeit,Estación
+HUD_YEAR,Année,Year,Jahr,Año
+HUD_GOLD,Or du royaume,Kingdom gold,Königreichsgold,Oro del reino
+SEASON_SPRING,Printemps,Spring,Frühling,Primavera
+SEASON_SUMMER,Été,Summer,Sommer,Verano
+SEASON_AUTUMN,Automne,Autumn,Herbst,Otoño
+SEASON_WINTER,Hiver,Winter,Winter,Invierno
+MENU_FILE,Fichier,File,Datei,Archivo
+MENU_HELP,Aide,Help,Hilfe,Ayuda
+FILE_SAVE,Sauvegarder,Save,Speichern,Guardar
+FILE_LOAD,Charger,Load,Laden,Cargar
+FILE_QUIT,Quitter,Quit,Beenden,Salir
+OPTION_SOUND,Son,Sound,Ton,Sonido
+OPTION_SPEED,Vitesse,Speed,Geschwindigkeit,Velocidad
+SPEED_1X,1×,1×,1×,1×
+SPEED_2X,2×,2×,2×,2×
+SPEED_4X,4×,4×,4×,4×
+HELP_OPEN,Aide,Help,Hilfe,Ayuda
+HELP_TEXT,Molette : zoom ; clic gauche maintenu : déplacer la carte ; bord de l’écran : défilement,Mouse wheel: zoom ; hold left click: move the map ; screen edge: scroll,Mausrad: Zoom ; linke Maustaste halten: Karte bewegen ; Bildschirmrand: scrollen,Rueda del ratón: zoom ; mantener botón izquierdo: mover el mapa ; borde de pantalla: desplazamiento
+DIALOG_OK,OK,OK,OK,Aceptar
+DIALOG_ERROR,Erreur,Error,Fehler,Error
+DIALOG_SAVE,Sauvegarde,Save,Speichern,Guardado
+DIALOG_LOAD,Chargement,Load,Laden,Carga
+SAVE_SUCCESS,Partie sauvegardée.,Game saved.,Spiel gespeichert.,Partida guardada.
+LOAD_SUCCESS,Partie chargée.,Game loaded.,Spiel geladen.,Partida cargada.
+SAVE_NOT_FOUND,Aucune sauvegarde trouvée.,No save game was found.,Kein Spielstand gefunden.,No se encontró una partida guardada.
+SAVE_FAILED,Impossible de sauvegarder la partie.,Could not save the game.,Spiel konnte nicht gespeichert werden.,No se pudo guardar la partida.
+LOAD_FAILED,Impossible de charger la partie ou la sauvegarde est invalide.,Could not load the game or the save is invalid.,Spielstand konnte nicht geladen werden oder ist ungültig.,No se pudo cargar la partida o la partida guardada no es válida.
+VOLUME_LABEL,Volume maître,Master volume,Masterlautstärke,Volumen maestro

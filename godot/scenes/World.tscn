@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://ds7uo4nx5t2im" path="res://scripts/Background.gd" id="3_7g83o"]
 [ext_resource type="Script" uid="uid://b8cmurv6mk4lr" path="res://scripts/ZoneLayer.gd" id="4_1lgw5"]
 [ext_resource type="Script" path="res://scripts/FloraLayer.gd" id="5_flora"]
+[ext_resource type="PackedScene" path="res://scenes/WorldHUD.tscn" id="6_hud"]
 
 [node name="Node2D" type="Node2D" unique_id=858895243]
 
@@ -30,3 +31,5 @@ script = ExtResource("5_flora")
 
 [node name="RoadLayer" type="Node2D" parent="." unique_id=690169301]
 script = ExtResource("2_d1c63")
+
+[node name="WorldHUD" parent="." instance=ExtResource("6_hud")]
