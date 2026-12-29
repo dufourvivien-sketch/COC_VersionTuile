@@ -1,3 +1,4 @@
+class_name RoadLayer
 extends Node2D
 
 const CENTER := Vector2(2048, 2048)
@@ -6,6 +7,8 @@ const TERRITORY_SIZE := 4096
 const ROAD_SIZE := 256
 const ROAD_HALF_SIZE := 128
 const MAIN_ROAD_HALF_WIDTH := 40.0
+
+var connecting_road_segments: Array[PackedVector2Array] = []
 
 
 func _ready() -> void:
@@ -131,6 +134,7 @@ func create_axis_path(start: Vector2, finish: Vector2) -> void:
 	if distance <= 0.0:
 		return
 
+	connecting_road_segments.append(PackedVector2Array([start, finish]))
 	var segment_count := int(ceil(distance / ROAD_SIZE))
 	var segment_length := distance / segment_count
 	var file_name := "road_horizontal.png" if horizontal else "road_vertical.png"
@@ -144,6 +148,30 @@ func create_axis_path(start: Vector2, finish: Vector2) -> void:
 			road.scale.x *= segment_scale
 		else:
 			road.scale.y *= segment_scale
+
+
+func is_position_on_road(position: Vector2, clearance: float) -> bool:
+	if (
+		absf(position.x - CENTER.x) <= MAIN_ROAD_HALF_WIDTH + clearance
+		or absf(position.y - CENTER.y) <= MAIN_ROAD_HALF_WIDTH + clearance
+	):
+		return true
+
+	for segment in connecting_road_segments:
+		var start := segment[0]
+		var direction := segment[1] - start
+		var projection := clampf(
+			(position - start).dot(direction) / direction.length_squared(),
+			0.0,
+			1.0
+		)
+		if (
+			position.distance_to(start + direction * projection)
+			<= clearance + MAIN_ROAD_HALF_WIDTH
+		):
+			return true
+
+	return false
 
 
 func create_road(file_name: String, position: Vector2) -> Sprite2D:

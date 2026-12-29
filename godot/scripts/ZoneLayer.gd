@@ -10,16 +10,10 @@ const ZONE_SHADER := """
 shader_type canvas_item;
 
 uniform float opacity : hint_range(0.0, 1.0) = 0.78;
-uniform float edge_fade : hint_range(0.0, 0.5) = 0.14;
 
 void fragment() {
 	vec4 zone_color = texture(TEXTURE, UV) * COLOR;
-	float edge_distance = min(
-		min(UV.x, 1.0 - UV.x),
-		min(UV.y, 1.0 - UV.y)
-	);
-	float fade = smoothstep(0.0, max(edge_fade, 0.001), edge_distance);
-	COLOR = vec4(zone_color.rgb, zone_color.a * opacity * fade);
+	COLOR = vec4(zone_color.rgb, zone_color.a * opacity);
 }
 """
 
@@ -46,9 +40,31 @@ void fragment() {
 }
 """
 
+const CASTLE_SHADER := """
+shader_type canvas_item;
+
+uniform float opacity : hint_range(0.0, 1.0) = 0.78;
+
+void fragment() {
+	vec4 castle_color = texture(TEXTURE, UV) * COLOR;
+	float white_background = smoothstep(
+		0.94,
+		0.99,
+		min(min(castle_color.r, castle_color.g), castle_color.b)
+	);
+	float alpha = 1.0 - white_background;
+	vec3 color = clamp(
+		(castle_color.rgb - vec3(white_background)) / max(alpha, 0.001),
+		vec3(0.0),
+		vec3(1.0)
+	);
+	COLOR = vec4(color, castle_color.a * alpha * opacity);
+}
+"""
+
 @export_range(0.0, 1.0) var zone_opacity := 0.78
-@export_range(0.0, 0.5) var edge_fade := 0.14
 @export_range(0.5, 2.0) var zone_scale := 1.2
+@export_range(1, 7, 1) var castle_level := 1
 
 var zone_material: ShaderMaterial
 var overlay_shader: Shader
@@ -80,10 +96,15 @@ func _ready():
 	zone_material = ShaderMaterial.new()
 	zone_material.shader = shader
 	zone_material.set_shader_parameter("opacity", zone_opacity)
-	zone_material.set_shader_parameter("edge_fade", edge_fade)
 
 	overlay_shader = Shader.new()
 	overlay_shader.code = OVERLAY_SHADER
+
+	var castle_shader := Shader.new()
+	castle_shader.code = CASTLE_SHADER
+	var castle_material := ShaderMaterial.new()
+	castle_material.shader = castle_shader
+	castle_material.set_shader_parameter("opacity", zone_opacity)
 
 	create_zone(
 		"res://assets/worlds/zones/agricole/spring.png",
@@ -121,32 +142,25 @@ func _ready():
 		MILITARY_POS
 	)
 
-	queue_redraw()
+	create_castle(castle_material)
 
 
-func _draw() -> void:
-	var ellipse := PackedVector2Array()
-	for index in range(65):
-		var angle := TAU * float(index) / 64.0
-		ellipse.append(
-			CASTLE_POS
-			+ Vector2(
-				cos(angle) * CASTLE_RADIUS.x,
-				sin(angle) * CASTLE_RADIUS.y
-			)
-		)
-
-	draw_colored_polygon(ellipse, Color(0.18, 0.14, 0.08, 0.3))
-	draw_polyline(ellipse, Color(0.9, 0.82, 0.58, 0.95), 8.0, true)
-	draw_string(
-		ThemeDB.fallback_font,
-		CASTLE_POS + Vector2(-140, 20),
-		"Château",
-		HORIZONTAL_ALIGNMENT_CENTER,
-		280,
-		64,
-		Color(1.0, 0.96, 0.84)
+func create_castle(material: ShaderMaterial) -> void:
+	var texture_path := (
+		"res://assets/worlds/zones/chateau/Chateau%d.png" % castle_level
 	)
+	var texture := load(texture_path) as Texture2D
+	if texture == null:
+		push_error("Texture de château introuvable : %s" % texture_path)
+		return
+
+	var castle := Sprite2D.new()
+	castle.texture = texture
+	castle.position = CASTLE_POS
+	castle.scale = Vector2.ONE * zone_scale
+	castle.material = material
+	castle.z_index = 2
+	add_child(castle)
 
 
 func create_zone(

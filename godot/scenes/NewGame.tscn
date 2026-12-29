@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bj1shs5bueivi"]
 
-[ext_resource type="Script" path="res://scripts/new_game.gd" id="1_new_game"]
+[ext_resource type="Script" uid="uid://phgyov7o3c2n" path="res://scripts/new_game.gd" id="1_new_game"]
 [ext_resource type="Texture2D" uid="uid://ic6jmen5s0rl" path="res://assets/menu/fond2.jpg" id="2_fond2"]
 
-[node name="NewGame" type="Control"]
+[node name="NewGame" type="Control" unique_id=264610552]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,7 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_new_game")
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=1475449242]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,7 +22,7 @@ grow_vertical = 2
 texture = ExtResource("2_fond2")
 expand_mode = 1
 
-[node name="Overlay" type="ColorRect" parent="."]
+[node name="Overlay" type="ColorRect" parent="." unique_id=1551039883]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,7 +31,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.454902)
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1165640827]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -45,34 +45,34 @@ offset_bottom = 220.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1242391316]
 layout_mode = 2
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 40
 theme_override_constants/margin_right = 40
 theme_override_constants/margin_bottom = 40
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=45154361]
 layout_mode = 2
 theme_override_constants/separation = 18
 
-[node name="Title" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Title" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=486837231]
 layout_mode = 2
 theme_override_font_sizes/font_size = 42
 horizontal_alignment = 1
 
-[node name="WorldNameLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="WorldNameLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1994508983]
 layout_mode = 2
 
-[node name="WorldNameEdit" type="LineEdit" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="WorldNameEdit" type="LineEdit" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=131642878]
 custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 
-[node name="StartButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="StartButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1523041162]
 custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 
-[node name="BackButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="BackButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=107770941]
 custom_minimum_size = Vector2(400, 50)
 layout_mode = 2
 

@@ -3,7 +3,7 @@ extends Sprite2D
 
 signal season_changed(season: GameEnums.Season)
 
-@export var style: String = "style1"
+@export var style: String = "style2"
 @export var season: GameEnums.Season = GameEnums.Season.WINTER
 
 const BACKGROUND_PATH := "res://assets/worlds/background/%s/%s.png"
